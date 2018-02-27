@@ -3,7 +3,6 @@ Welcome to the GutEngine-project wiki!
 # WorldWarDotDotDot - production timeline
 
 ## March 31st: 
--TODO:
     - Game rules established
     - Grid partitioning done
     - Cells hold direction and force value
